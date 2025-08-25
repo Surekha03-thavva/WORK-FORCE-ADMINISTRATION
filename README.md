@@ -6,6 +6,8 @@
 //Click Submit.
 //Now write the code logic here
 //Code Snippet:
+
+
 trigger EmpInsert on Employee__c (before insert) {
 
 	for(Employee__c pass : Trigger.New){
